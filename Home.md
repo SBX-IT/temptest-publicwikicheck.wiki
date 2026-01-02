@@ -1,2 +1,2 @@
 Welcome to the temptest-publicwikicheck wiki!
-[Page Name](SBX-IT/temptest-publicwikicheck)
+[Test Page](SBX-IT/temptest-publicwikicheck)
